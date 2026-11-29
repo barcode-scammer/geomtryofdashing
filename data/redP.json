@@ -8,6 +8,11 @@
     "percentToQualify": 100,
     "skillsets": "memory",
     "enjoyment": "?/10",
-    "records": [
+    "records": [ {
+         "user": "Atlas",
+            "link": "https://medal.tv/games/geometry-dash/clips/nKP03ylSbVSSZNkEe?invite=cr-MSxBT3UsMzMwMjY2OTc1",
+            "percent": 100,
+            "enj": "?"
+        }
     ]
 }
